@@ -19,15 +19,17 @@ hardware attached to scratch.
 The available implementations are either too specialized, or lack some flexibility in configuration.
 The code provided here is based on code from /simon/, which was basically reorganized.
 The implementation has the following goals:
-• Modularization of Software (server connection, data model, configuration)
-• Configuration in XML for various adapter-settings; versioning of config files.
-• GUI for monitoring and simulation on non-Raspberry environments
-• some documentation
-• dynamic mapping of broadcast names and variable names to the scratch world
-• GPIO-Numbering is BCM related.
-• on the backend, use Rpi.GPIO library, but allow for exchange with other libraries.
+<ul>
+<li> Modularization of Software (server connection, data model, configuration)</li>
+<li>Configuration in XML for various adapter-settings; versioning of config files.</li>
+<li>GUI for monitoring and simulation on non-Raspberry environments</li><li>some documentation</li>
+<li>dynamic mapping of broadcast names and variable names to the scratch world</li>
+<li>GPIO-Numbering is BCM related.</li>
+<li>on the backend, use Rpi.GPIO library, but allow for exchange with other libraries.</li>
+</ul>
 Performance was not a primary goal. If you need to squeeze out a few cpu-cycles, then head for a C++
 based implementation.
 
-/simon/ see http://cymplecy.wordpress.com/2013/04/22/scratch-gpio-version-2-introduction-for-beginners/
-/silent/ „SILENT: un’interfaccia tra Scratch e LEGO NXT“, Luca Zenatti
+/simon/ see http://cymplecy.wordpress.com/2013/04/22/scratch-gpio-version-2-introduction-for-beginners<br/>
+/silent/ „SILENT: un’interfaccia tra Scratch e LEGO NXT“, Luca Zenatti<br/>
+/rsp/ see http://wiki.scratch.mit.edu/wiki/Remote_Sensors_Protocol
