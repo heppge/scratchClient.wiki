@@ -32,4 +32,4 @@ based implementation.
 
 /simon/ see http://cymplecy.wordpress.com/2013/04/22/scratch-gpio-version-2-introduction-for-beginners<br/>
 /silent/ „SILENT: un’interfaccia tra Scratch e LEGO NXT“, Luca Zenatti<br/>
-/rsp/ see http://wiki.scratch.mit.edu/wiki/Remote_Sensors_Protocol
+/rsp/ see https://en.scratch-wiki.info/wiki/Remote_Sensors_Protocol
